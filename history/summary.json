@@ -76,16 +76,16 @@
     "url": "smtp2.ilger.it",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp2-ilger-com",
-    "status": "down",
-    "uptime": "96.72%",
-    "uptimeDay": "96.01%",
+    "status": "up",
+    "uptime": "96.71%",
+    "uptimeDay": "81.66%",
     "uptimeWeek": "75.56%",
-    "uptimeMonth": "80.55%",
-    "uptimeYear": "98.26%",
+    "uptimeMonth": "79.95%",
+    "uptimeYear": "98.21%",
     "time": 130,
-    "timeDay": 117,
-    "timeWeek": 130,
-    "timeMonth": 135,
+    "timeDay": 120,
+    "timeWeek": 128,
+    "timeMonth": 134,
     "timeYear": 132,
     "dailyMinutesDown": {
       "2026-01-25": 20,
@@ -113,7 +113,7 @@
       "2026-12-13": 592,
       "2026-12-15": 208,
       "2026-12-17": 397,
-      "2026-12-18": 0
+      "2026-12-18": 264
     }
   },
   {
