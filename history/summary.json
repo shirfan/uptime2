@@ -14,7 +14,7 @@
     "timeDay": 588,
     "timeWeek": 1078,
     "timeMonth": 973,
-    "timeYear": 909,
+    "timeYear": 908,
     "dailyMinutesDown": {
       "2026-02-13": 34,
       "2026-05-13": 122,
@@ -38,7 +38,7 @@
     "timeDay": 628,
     "timeWeek": 946,
     "timeMonth": 896,
-    "timeYear": 849,
+    "timeYear": 848,
     "dailyMinutesDown": {
       "2026-01-25": 21,
       "2026-02-06": 35,
@@ -76,15 +76,15 @@
     "url": "smtp2.ilger.it",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp2-ilger-com",
-    "status": "down",
-    "uptime": "96.69%",
-    "uptimeDay": "75.81%",
-    "uptimeWeek": "81.72%",
-    "uptimeMonth": "80.29%",
-    "uptimeYear": "98.14%",
+    "status": "up",
+    "uptime": "96.68%",
+    "uptimeDay": "64.26%",
+    "uptimeWeek": "80.08%",
+    "uptimeMonth": "79.91%",
+    "uptimeYear": "98.11%",
     "time": 130,
-    "timeDay": 114,
-    "timeWeek": 126,
+    "timeDay": 112,
+    "timeWeek": 124,
     "timeMonth": 131,
     "timeYear": 132,
     "dailyMinutesDown": {
@@ -114,7 +114,7 @@
       "2026-12-15": 208,
       "2026-12-17": 397,
       "2026-12-18": 264,
-      "2026-12-19": 348
+      "2026-12-19": 515
     }
   },
   {
