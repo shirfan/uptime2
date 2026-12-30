@@ -13,7 +13,7 @@
     "time": 916,
     "timeDay": 899,
     "timeWeek": 892,
-    "timeMonth": 968,
+    "timeMonth": 966,
     "timeYear": 909,
     "dailyMinutesDown": {
       "2026-02-13": 34,
@@ -37,7 +37,7 @@
     "time": 849,
     "timeDay": 870,
     "timeWeek": 827,
-    "timeMonth": 878,
+    "timeMonth": 872,
     "timeYear": 845,
     "dailyMinutesDown": {
       "2026-01-25": 21,
@@ -60,7 +60,7 @@
     "time": 907,
     "timeDay": 899,
     "timeWeek": 868,
-    "timeMonth": 875,
+    "timeMonth": 870,
     "timeYear": 911,
     "dailyMinutesDown": {
       "2026-01-25": 34,
@@ -78,10 +78,10 @@
     "slug": "smtp2-ilger-com",
     "status": "down",
     "uptime": "96.59%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "86.62%",
-    "uptimeMonth": "80.81%",
-    "uptimeYear": "97.65%",
+    "uptimeDay": "95.85%",
+    "uptimeWeek": "86.03%",
+    "uptimeMonth": "80.72%",
+    "uptimeYear": "97.64%",
     "time": 131,
     "timeDay": 123,
     "timeWeek": 133,
@@ -121,7 +121,7 @@
       "2026-12-25": 163,
       "2026-12-27": 604,
       "2026-12-28": 581,
-      "2026-12-30": 0
+      "2026-12-30": 60
     }
   },
   {
@@ -138,7 +138,7 @@
     "time": 131,
     "timeDay": 143,
     "timeWeek": 140,
-    "timeMonth": 134,
+    "timeMonth": 133,
     "timeYear": 132,
     "dailyMinutesDown": {
       "2026-05-21": 76
