@@ -13,7 +13,7 @@
     "time": 915,
     "timeDay": 967,
     "timeWeek": 879,
-    "timeMonth": 961,
+    "timeMonth": 957,
     "timeYear": 909,
     "dailyMinutesDown": {
       "2026-02-13": 34,
@@ -37,7 +37,7 @@
     "time": 849,
     "timeDay": 910,
     "timeWeek": 807,
-    "timeMonth": 868,
+    "timeMonth": 866,
     "timeYear": 845,
     "dailyMinutesDown": {
       "2026-01-25": 21,
@@ -60,8 +60,8 @@
     "time": 907,
     "timeDay": 1075,
     "timeWeek": 881,
-    "timeMonth": 875,
-    "timeYear": 911,
+    "timeMonth": 869,
+    "timeYear": 912,
     "dailyMinutesDown": {
       "2026-01-25": 34,
       "2026-02-13": 34,
@@ -76,16 +76,16 @@
     "url": "smtp2.ilger.it",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp2-ilger-com",
-    "status": "up",
+    "status": "down",
     "uptime": "96.57%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "82.91%",
     "uptimeMonth": "80.29%",
     "uptimeYear": "97.54%",
     "time": 131,
     "timeDay": 124,
     "timeWeek": 127,
-    "timeMonth": 132,
+    "timeMonth": 131,
     "timeYear": 132,
     "dailyMinutesDown": {
       "2026-01-25": 20,
@@ -121,7 +121,8 @@
       "2026-12-25": 163,
       "2026-12-27": 604,
       "2026-12-28": 581,
-      "2026-12-30": 538
+      "2026-12-30": 538,
+      "2027-01-02": 0
     }
   },
   {
@@ -138,7 +139,7 @@
     "time": 131,
     "timeDay": 122,
     "timeWeek": 134,
-    "timeMonth": 133,
+    "timeMonth": 131,
     "timeYear": 132,
     "dailyMinutesDown": {
       "2026-05-21": 76
